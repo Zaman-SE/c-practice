@@ -2,14 +2,14 @@
 
 int main()
 {
-    int i = 0;
-    while(i++ < 3) printf("%d ", i);
-    printf("| i=%d\n", i);
-    i=3;
-    while(i--) printf("%d ", i);
-    printf("| i=%d\n", i);
-    while(++i < 3) printf("%d ", i);
-    printf("| i=%d\n", i);
+    int n = 4;
+    for(int i = 1; i <= n; i++){
+        for(int j = 1; j <= i; j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+
 
 }
 
